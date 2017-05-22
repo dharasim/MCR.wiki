@@ -5,7 +5,7 @@ The purpose of this wiki is to collect links to published musical corpora includ
 ## Pop / Rock corpus of harmonic labels
 
 - <http://rockcorpus.midside.com>
-- by Travor de Clercq and David Temperley 
+- by Trevor deClercq and David Temperley 
 - first published in 2011
 - Corpus of harmonic labels for Pop / Rock songs in standard roman numeral notation
 
