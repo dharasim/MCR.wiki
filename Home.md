@@ -17,11 +17,15 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - corpus of chord sequences of Jazz standards from Realbooks
 - community-based data set
 
+## McGill Billboard Project
+- <http://ddmal.music.mcgill.ca/research/billboard>
+- by John Ashley Burgoyne, Jonathan Wild, and Ichiro Fujinaga
+- *An Expert Ground Truth Set for Audio Chord Recognition and Music Analysis*
+
+
 ## Links without description
 
 - <http://u.osu.edu/tavern/>
-
-- <http://ddmal.music.mcgill.ca/research/billboard>
 - <http://isophonics.net/content/reference-annotations-beatles>
 - <http://ycac.yale.edu/downloads>
 
