@@ -7,12 +7,20 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - <http://rockcorpus.midside.com>
 - by Trevor deClercq and David Temperley 
 - first published in 2011
-- Corpus of harmonic labels for Pop / Rock songs in standard roman numeral notation
+- corpus of harmonic labels for Pop / Rock songs in standard roman numeral notation
+
+## iReal Jazz chord sequences
+
+- <http://musiccog.ohio-state.edu/home/index.php/iRb_Jazz_Corpus>
+- by Yuri Broze and Daniel Shanahan
+- in humdrum format
+- corpus of chord sequences of Jazz standards from Realbooks
+- community-based data set
 
 ## Links without description
 
 - <http://u.osu.edu/tavern/>
-- <http://musiccog.ohio-state.edu/home/index.php/iRb_Jazz_Corpus>
+
 - <http://ddmal.music.mcgill.ca/research/billboard>
 - <http://isophonics.net/content/reference-annotations-beatles>
 - <http://ycac.yale.edu/downloads>
