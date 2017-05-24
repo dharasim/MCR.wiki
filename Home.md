@@ -28,8 +28,3 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - <http://u.osu.edu/tavern/>
 - <http://isophonics.net/content/reference-annotations-beatles>
 - <http://ycac.yale.edu/downloads>
-
-## TAVERN
-
-- <http://u.osu.edu/tavern/> 
-
