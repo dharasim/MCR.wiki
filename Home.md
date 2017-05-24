@@ -31,5 +31,5 @@ The purpose of this wiki is to collect links to published musical corpora includ
 
 ## TAVERN
 
-- <http://u.osu.edu/tavern/ > 
+- <http://u.osu.edu/tavern/> 
 
