@@ -22,9 +22,14 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - by John Ashley Burgoyne, Jonathan Wild, and Ichiro Fujinaga
 - *An Expert Ground Truth Set for Audio Chord Recognition and Music Analysis*
 
+## TAVERN
+- <http://u.osu.edu/tavern/>
+- by Johanna Devaney, Claire Arthur, Nathaniel Condit-Schultz, and Kirsten Nisula
+- theme and variation encodings with roman numerals
+- themes and variations for piano by Mozart and Beethoven, divided into 1060 phrases
+- annotated with roman numerals
 
 ## Links without description
 
-- <http://u.osu.edu/tavern/>
 - <http://isophonics.net/content/reference-annotations-beatles>
 - <http://ycac.yale.edu/downloads>
