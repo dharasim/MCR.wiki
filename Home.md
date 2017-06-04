@@ -68,20 +68,27 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - <https://staff.aist.go.jp/m.goto/RWC-MDB/>
 
 ## GTTM Database
+- <http://gttm.jp/gttm/database/>
 - by Masatoshi Hamanaka, Keiji Hirata, and Satoshi Tojo
 - 300 8-bar phrases of monophonic melodies from western classical music
 - XML format
 
 ## Kostka-Payne Korpus
-- by David Temperley
 - <http://davidtemperley.com/kp-stats/>
+- by David Temperley
 - corpus consisting of 46 chord-analyzed excerpts in the workbook accompanying the theory textbook *Tonal Harmony* by Stefan Kostka and Dorothy Payne
 
 ## Essen Associative Code and Folksong Database
 - <http://esac-data.org>
 
 ## Annotated jazz chord progression corpus
-- by Mark Granroth-Wilding and Mark Steedman
 - <http://jazzparser.granroth-wilding.co.uk/ParserPaper.html>
+- by Mark Granroth-Wilding and Mark Steedman
 
+## Finnish Folk Song Database
+- <http://esavelmat.jyu.fi/collection_download.html>
+- by Tuomas Eerola and Petri Toiviainen
 
+## Verovio Humdrum Viewer Online Repertories
+- <http://doc.verovio.humdrum.org/repertory/>
+- scores in humdrum format
