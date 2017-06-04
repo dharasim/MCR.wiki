@@ -29,8 +29,23 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - themes and variations for piano by Mozart and Beethoven, divided into 1060 phrases
 - annotated with roman numerals
 
-## Links without description
-
+## Beatles Corpus
 - <http://isophonics.net/content/reference-annotations-beatles>
+- by Chris Harte
+- annotations of Beatles songs
+- annotated features: beats, chords, keys, and form
+
+## Yale Classical Archives Corpus
 - <http://ycac.yale.edu/downloads>
+- by Christopher White and Ian Quinn
+- [poster](http://ycac.yale.edu/sites/default/files/files/YCAC-ICMPC-Poster.pdf) from ISMIR 2014
+- pitch-class and time data from MIDI files contributed by users of <http://classicalarchives.com>
+- data is presented using *salami slices*
+
+## ELVIS project
+
 - <https://elvisproject.ca>
+
+## RAMEAU
+
+- ??
