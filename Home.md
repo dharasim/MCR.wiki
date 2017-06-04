@@ -39,7 +39,7 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - <http://ycac.yale.edu/downloads>
 - by Christopher White and Ian Quinn
 - [poster](http://ycac.yale.edu/sites/default/files/files/YCAC-ICMPC-Poster.pdf) from ISMIR 2014
-- pitch-class and time data from MIDI files contributed by users of <http://classicalarchives.com>
+- pitch-class and time data from MIDI files contributed by users of <classicalarchives.com>
 - data is presented using *salami slices*
 
 ## ELVIS project
