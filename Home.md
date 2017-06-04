@@ -54,3 +54,10 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - *no link to the data set available*
 - by Pedro Kröger, Alexandre Passos, Marcos Sampaio, and Givaldo de Cidra
 - the [paper](http://www.academia.edu/2995136/RAMEAU_A_SYSTEM_FOR_AUTOMATIC_HARMONIC_ANALYSIS) that describes the data set
+
+## Band-in-a-Box Jazz standards
+
+- Band-in-a-Box files available at <http://bhs.minor9.com/>
+- converted by Keunwoo Choi, George Fazekas, and Mark Sandler into one [.txt-file](https://github.com/keunwoochoi/lstm_real_book/blob/master/chord_sentences.txt) for the research presented in [this article](https://arxiv.org/abs/1604.05358#)
+- chords of Jazz standards with time information in beats
+
