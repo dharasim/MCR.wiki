@@ -43,21 +43,45 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - data is presented using *salami slices*
 
 ## ELVIS project
-
 - <https://elvisproject.ca>
 - part of [SIMSSA](https://simssa.ca), the Single Interface for Music Score Searching and Analysis project
 - 2852 Pieces and 3358 Movements by 164 Composers
 - symbolic data in formats such as MEI, MusicXML, MIDI, and others
 
 ## RAMEAU
-
 - *no link to the data set available*
 - by Pedro Kröger, Alexandre Passos, Marcos Sampaio, and Givaldo de Cidra
 - the [paper](http://www.academia.edu/2995136/RAMEAU_A_SYSTEM_FOR_AUTOMATIC_HARMONIC_ANALYSIS) that describes the data set
 
 ## Band-in-a-Box Jazz standards
-
 - Band-in-a-Box files available at <http://bhs.minor9.com/>
 - converted by Keunwoo Choi, George Fazekas, and Mark Sandler into one [.txt-file](https://github.com/keunwoochoi/lstm_real_book/blob/master/chord_sentences.txt) for the research presented in [this article](https://arxiv.org/abs/1604.05358#)
 - chords of Jazz standards with time information in beats
+
+## Weimar Jazz Database
+- <http://jazzomat.hfm-weimar.de/dbformat/dbcontent.html>
+- part of the [Jazzomat Research Project](http://jazzomat.hfm-weimar.de)
+- time-annotated MIDI melodies from monophonic Jazz solos
+- chords and transcriptions in staff notation included
+
+## Real world computing data base
+- <https://staff.aist.go.jp/m.goto/RWC-MDB/>
+
+## GTTM Database
+- by Masatoshi Hamanaka, Keiji Hirata, and Satoshi Tojo
+- 300 8-bar phrases of monophonic melodies from western classical music
+- XML format
+
+## Kostka-Payne Korpus
+- by David Temperley
+- <http://davidtemperley.com/kp-stats/>
+- corpus consisting of 46 chord-analyzed excerpts in the workbook accompanying the theory textbook *Tonal Harmony* by Stefan Kostka and Dorothy Payne
+
+## Essen Associative Code and Folksong Database
+- <http://esac-data.org>
+
+## Annotated jazz chord progression corpus
+- by Mark Granroth-Wilding and Mark Steedman
+- <http://jazzparser.granroth-wilding.co.uk/ParserPaper.html>
+
 
