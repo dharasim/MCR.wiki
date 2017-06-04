@@ -39,13 +39,18 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - <http://ycac.yale.edu/downloads>
 - by Christopher White and Ian Quinn
 - [poster](http://ycac.yale.edu/sites/default/files/files/YCAC-ICMPC-Poster.pdf) from ISMIR 2014
-- pitch-class and time data from MIDI files contributed by users of <classicalarchives.com>
+- pitch-class and time data from MIDI files contributed by users of <http://classicalarchives.com>
 - data is presented using *salami slices*
 
 ## ELVIS project
 
 - <https://elvisproject.ca>
+- part of [SIMSSA](https://simssa.ca), the Single Interface for Music Score Searching and Analysis project
+- 2852 Pieces and 3358 Movements by 164 Composers
+- symbolic data in formats such as MEI, MusicXML, MIDI, and others
 
 ## RAMEAU
 
-- ??
+- *no link to the data set available*
+- by Pedro Kröger, Alexandre Passos, Marcos Sampaio, and Givaldo de Cidra
+- the [paper](http://www.academia.edu/2995136/RAMEAU_A_SYSTEM_FOR_AUTOMATIC_HARMONIC_ANALYSIS) that describes the data set
