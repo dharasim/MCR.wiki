@@ -49,7 +49,7 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - symbolic data in formats such as MEI, MusicXML, MIDI, and others
 
 ## RAMEAU
-- *no link to the data set available*
+- <https://github.com/kroger/rameau>
 - by Pedro Kröger, Alexandre Passos, Marcos Sampaio, and Givaldo de Cidra
 - the [paper](http://www.academia.edu/2995136/RAMEAU_A_SYSTEM_FOR_AUTOMATIC_HARMONIC_ANALYSIS) that describes the data set
 
