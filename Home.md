@@ -2,12 +2,13 @@
 
 The purpose of this wiki is to collect links to published musical corpora including some explanations. Hopefully, it is useful to some students and researchers that study music. The corpora are not listed in a praticular order, yet. Everybody is welcome to contribute!
 
-## Pop / Rock corpus of harmonic labels
+## RS200 Pop / Rock corpus of harmonic labels
 
 - <http://rockcorpus.midside.com>
 - by Trevor deClercq and David Temperley 
 - first published in 2011
 - corpus of harmonic labels for Pop / Rock songs in standard roman numeral notation
+- planned to increase to all 500 pieces of Rolling Stones collection
 
 ## iReal Jazz chord sequences
 
