@@ -92,4 +92,8 @@ The purpose of this wiki is to collect links to published musical corpora includ
 
 ## Verovio Humdrum Viewer Online Repertories
 - <http://doc.verovio.humdrum.org/repertory/>
-- scores in humdrum format
+- scores in humdrum format, directly accessible using the Verovio Humdrum viewer
+
+## Kern Scores Music Collection
+- <http://kern.humdrum.org/cgi-bin/browse?l=/>
+- A library of virtual musical scores in the Humdrum **kern data format.
