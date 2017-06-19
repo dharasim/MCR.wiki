@@ -100,3 +100,4 @@ The purpose of this wiki is to collect links to published musical corpora includ
 
 # Links
 * List of musical corpora (also audio): http://musicalmetacreation.org/links/corpora/. The individual links listed there will be also incorporated into this list in the future.
+* List of data sets by David Meredith: http://www.titanmusic.com/data.php
