@@ -97,3 +97,6 @@ The purpose of this wiki is to collect links to published musical corpora includ
 ## Kern Scores Music Collection
 - <http://kern.humdrum.org/cgi-bin/browse?l=/>
 - A library of virtual musical scores in the Humdrum **kern data format.
+
+# Links
+* List of musical corpora (also audio): http://musicalmetacreation.org/links/corpora/. The individual links listed there will be also incorporated into this list in the future.
