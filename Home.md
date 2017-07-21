@@ -98,6 +98,12 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - <http://kern.humdrum.org/cgi-bin/browse?l=/>
 - A library of virtual musical scores in the Humdrum **kern data format.
 
+## Henrik Norbeck's ABC Tunes
+- <http://www.norbeck.nu/abc/>
+- by Henrik Norbeck, Stockholm, Sweden.
+- A free online tune book of mostly Irish and Swedish traditional music
+- Sheet music and lyrics for more than 2800 tunes in ABC format
+
 # Links
 * List of musical corpora (also audio): http://musicalmetacreation.org/links/corpora/. The individual links listed there will be also incorporated into this list in the future.
 * List of data sets by David Meredith: http://www.titanmusic.com/data.php
