@@ -109,6 +109,12 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - Carnatic, Hindustani, Turkish-Maqam, Beijing Opera, and Arab-Andalusian 
 - mix of audio and symbolic formats
 
+## Harmonic analysis of Joseph Haydn's "Sun Quartets"
+- <https://github.com/napulen/haydn_op20_harm>
+- 6 Classical string quartets analyzed
+- 5000+ chord annotations in the **harm syntax
+- annotated by Nestor Napoles and Rafael Caro
+
 # Links
 * List of musical corpora (also audio): http://musicalmetacreation.org/links/corpora/. The individual links listed there will be also incorporated into this list in the future.
 * List of data sets by David Meredith: http://www.titanmusic.com/data.php
