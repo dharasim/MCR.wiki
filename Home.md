@@ -115,6 +115,14 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - 5000+ chord annotations in the **harm syntax
 - annotated by Nestor Napoles and Rafael Caro
 
+## Josquin Research Project
+- Jesse Rodin, Craig Sapp, Clare Bokulich
+- [http://josquin.stanford.edu](http://josquin.stanford.edu), [github](https://github.com/josquin-research-project/jrp-scores)
+- ca. 750 movements from ca. 1420 - 1520
+- collected in Humdrum (on GH), available in many other formats
+- CC-BY-SA 4.0 (derivates must be published under similar license)
+- web interface for analytic queries
+
 # Links
 * List of musical corpora (also audio): http://musicalmetacreation.org/links/corpora/. The individual links listed there will be also incorporated into this list in the future.
 * List of data sets by David Meredith: http://www.titanmusic.com/data.php
