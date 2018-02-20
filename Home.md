@@ -123,6 +123,12 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - CC-BY-SA 4.0 (derivates must be published under similar license)
 - web interface for analytic queries
 
+## kunstderfuge.com
+
+- 19.300 MIDI files in total, 17.500 in "XL Zip Archive"
+- requires "academic subscription"
+- [website info](http://kunstderfuge.com/info.htm)
+
 # Links
 * List of musical corpora (also audio): http://musicalmetacreation.org/links/corpora/. The individual links listed there will be also incorporated into this list in the future.
 * List of data sets by David Meredith: http://www.titanmusic.com/data.php
