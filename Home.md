@@ -1,6 +1,6 @@
 # Welcome to the Musical Corpora Register!
 
-The purpose of this wiki is to collect links to published musical corpora including some explanations. Hopefully, it is useful to some students and researchers that study music. The corpora are not listed in a praticular order, yet. Everybody is welcome to contribute!
+The purpose of this wiki is to collect links to published musical corpora including some explanations. Hopefully, it is useful to some students and researchers that study music. The corpora are not listed in a particular order, yet. Everybody is welcome to contribute!
 
 ## RS200 Pop / Rock corpus of harmonic labels
 
@@ -98,6 +98,11 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - <http://kern.humdrum.org/cgi-bin/browse?l=/>
 - A library of virtual musical scores in the Humdrum **kern data format.
 
+## MuseData
+- http://www.musedata.org/
+- krn format.
+- mostly Baroque and Classical music.
+
 ## Henrik Norbeck's ABC Tunes
 - <http://www.norbeck.nu/abc/>
 - by Henrik Norbeck, Stockholm, Sweden.
@@ -141,6 +146,35 @@ The Million Song Dataset is a freely-available collection of audio features and 
   - tagtraum genre annotations -> genre labels
   - Top MAGD dataset -> more genre labels
 - [Link](https://labrosa.ee.columbia.edu/millionsong/)
+
+## The Lakh MIDI Dataset
+- http://colinraffel.com/projects/lmd/
+- MIDI format
+
+## Art song vocal lines
+- Collection of vocal lines from songs by 19th century [French](https://github.com/leighvh1/19th-century-art-songs-by-French-composers) and [German](https://github.com/leighvh1/19th-century-art-songs-by-German-composers) composers
+- .krn format.
+- Leigh Van Handel
+
+## ScoresOfScores - Lieder Encoding Project
+- https://github.com/MarkGotham/ScoresOfScores
+- 300 works completing some of the LvH vocal lines into full songs.
+- xml and mscx formats. 
+
+## OpenScore
+- https://openscore.cc/)
+- MuseScore (mscx) format.
+
+## music21 Corpus
+- http://web.mit.edu/music21/doc/about/referenceCorpus.html
+- metacorpus
+- formats parsed by music21
+
+## Nottingham dataset, cleaned version
+- https://github.com/jukedeck/nottingham-dataset
+
+## Neuma
+- http://neuma.huma-num.fr/
 
 # Links
 * List of musical corpora (also audio): http://musicalmetacreation.org/links/corpora/. The individual links listed there will be also incorporated into this list in the future.
