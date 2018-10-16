@@ -179,3 +179,7 @@ The Million Song Dataset is a freely-available collection of audio features and 
 # Links
 * List of musical corpora (also audio): http://musicalmetacreation.org/links/corpora/. The individual links listed there will be also incorporated into this list in the future.
 * List of data sets by David Meredith: http://www.titanmusic.com/data.php
+
+## SymbTr (Turkish Maqam; symbolic)
+* SymbTr-scores are provided in text, MusicXML, PDF, MIDI and mu2 formats
+* https://github.com/MTG/SymbTr
