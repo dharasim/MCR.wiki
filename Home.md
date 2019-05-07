@@ -176,6 +176,12 @@ The Million Song Dataset is a freely-available collection of audio features and 
 ## Neuma
 - http://neuma.huma-num.fr/
 
+## CMME (Computerized Mensural Music Editing)
+- large collections of 16th century scores
+- available on GitHub
+- with tool to translate to MusiXML
+- http://www.cmme.org/
+
 # Links
 * List of musical corpora (also audio): http://musicalmetacreation.org/links/corpora/. The individual links listed there will be also incorporated into this list in the future.
 * List of data sets by David Meredith: http://www.titanmusic.com/data.php
