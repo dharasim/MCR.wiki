@@ -79,16 +79,21 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - by David Temperley
 - corpus consisting of 46 chord-analyzed excerpts in the workbook accompanying the theory textbook *Tonal Harmony* by Stefan Kostka and Dorothy Payne
 
+## Dutch Folk Song Database (The Meertens Tune Collections / MTC-ANN)
+- <http://www.liederenbank.nl/mtc/>
+- kern, midi, lilypond, mp3
+
 ## Essen Associative Code and Folksong Database
 - <http://esac-data.org>
+
+## Finnish Folk Song Database
+- <http://esavelmat.jyu.fi/collection_download.html>
+- by Tuomas Eerola and Petri Toiviainen
 
 ## Annotated jazz chord progression corpus
 - <http://jazzparser.granroth-wilding.co.uk/ParserPaper.html>
 - by Mark Granroth-Wilding and Mark Steedman
 
-## Finnish Folk Song Database
-- <http://esavelmat.jyu.fi/collection_download.html>
-- by Tuomas Eerola and Petri Toiviainen
 
 ## Verovio Humdrum Viewer Online Repertories
 - <http://doc.verovio.humdrum.org/repertory/>
@@ -127,6 +132,10 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - collected in Humdrum (on GH), available in many other formats
 - CC-BY-SA 4.0 (derivates must be published under similar license)
 - web interface for analytic queries
+
+## JKU Pattern Development Database
+- for "Discovery of Repeated Themes & Sections" MIREX task
+- <http://tomcollinsresearch.net/research/data/mirex/JKUPDD-Aug2013.zip>
 
 ## kunstderfuge.com
 
