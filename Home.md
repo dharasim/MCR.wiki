@@ -198,3 +198,7 @@ The Million Song Dataset is a freely-available collection of audio features and 
 ## SymbTr (Turkish Maqam; symbolic)
 * SymbTr-scores are provided in text, MusicXML, PDF, MIDI and mu2 formats
 * https://github.com/MTG/SymbTr
+
+## Johann Crueger Cantional Settings
+* Lilypond files
+* https://miami.uni-muenster.de/Record/c8e13273-c323-4c20-93f3-e3e6caff3224 (ZIP file)
