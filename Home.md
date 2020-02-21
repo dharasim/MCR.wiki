@@ -125,6 +125,11 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - 5000+ chord annotations in the **harm syntax
 - annotated by Nestor Napoles and Rafael Caro
 
+## Analyses of the Algomus group
+- <http://www.algomus.fr/data/>
+- sonata form structure and cadences (2000+ labels) of 32 Mozart string quartet movements
+- S/CS/CS2 patterns, cadences, pedals (1000+ labels) of 24 Bach fugues + 12 Shostakovich fugues (op.57, 1952)
+
 ## Josquin Research Project
 - Jesse Rodin, Craig Sapp, Clare Bokulich
 - [http://josquin.stanford.edu](http://josquin.stanford.edu), [github](https://github.com/josquin-research-project/jrp-scores)
