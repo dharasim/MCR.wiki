@@ -130,6 +130,11 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - sonata form structure and cadences (2000+ labels) of 32 Mozart string quartet movements
 - S/CS/CS2 patterns, cadences, pedals (1000+ labels) of 24 Bach fugues + 12 Shostakovich fugues (op.57, 1952)
 
+## Beethoven Piano Sonatas with Functional Harmony (BPS-FH)
+- <https://github.com/Tsung-Ping/functional-harmony>
+- chord and phrase annotations for 32 piano sonatas (Excel files)
+- Explaining paper: <http://ismir2018.ircam.fr/doc/pdfs/178_Paper.pdf>
+
 ## Josquin Research Project
 - Jesse Rodin, Craig Sapp, Clare Bokulich
 - [http://josquin.stanford.edu](http://josquin.stanford.edu), [github](https://github.com/josquin-research-project/jrp-scores)
