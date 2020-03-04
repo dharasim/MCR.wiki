@@ -23,6 +23,15 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - by John Ashley Burgoyne, Jonathan Wild, and Ichiro Fujinaga
 - *An Expert Ground Truth Set for Audio Chord Recognition and Music Analysis*
 
+## Performed MIDI Dataset
+- https://github.com/fosfrancesco/performed-midi-dataset
+- MIDI from recorded piano music temporally matched to the sheet music (in MuseScore format)
+- 1104 performances of 205 works
+
+## MAESTRO (by Magenta)
+- https://magenta.tensorflow.org/datasets/maestro
+- ~200h of piano solo recordings with temporal matching to MIDI
+
 ## TAVERN
 - <http://u.osu.edu/tavern/>
 - by Johanna Devaney, Claire Arthur, Nathaniel Condit-Schultz, and Kirsten Nisula
@@ -181,8 +190,13 @@ The Million Song Dataset is a freely-available collection of audio features and 
 - xml and mscx formats. 
 
 ## OpenScore
-- https://openscore.cc/)
-- MuseScore (mscx) format.
+- https://musescore.com/OpenScore
+- Sheet music in MuseScore (mscx) format
+
+## Choral Wiki
+- https://www.cpdl.org/wiki/
+- Sheet music of choral music in various engraving formats
+- community of music lovers, especially for Baroque and Renaissance
 
 ## music21 Corpus
 - http://web.mit.edu/music21/doc/about/referenceCorpus.html
@@ -191,9 +205,12 @@ The Million Song Dataset is a freely-available collection of audio features and 
 
 ## Nottingham dataset, cleaned version
 - https://github.com/jukedeck/nottingham-dataset
+- ABC format
 
 ## Neuma
 - http://neuma.huma-num.fr/
+- MEI format
+- 12 composers (Mozart, Haydn, Brumel, Bach, Berlioz....)
 
 ## CMME (Computerized Mensural Music Editing)
 - large collections of 16th century scores
