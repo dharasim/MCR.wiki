@@ -103,7 +103,6 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - <http://jazzparser.granroth-wilding.co.uk/ParserPaper.html>
 - by Mark Granroth-Wilding and Mark Steedman
 
-
 ## Verovio Humdrum Viewer Online Repertories
 - <http://doc.verovio.humdrum.org/repertory/>
 - scores in humdrum format, directly accessible using the Verovio Humdrum viewer
@@ -158,7 +157,8 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - complete critical edition of musical settings of Torquato Tasso's poems
 - ca. 650 madrigals and 150 related works from [1572-1649](https://www.tassomusic.org/analysis/publisher-date)
 - collected in Humdrum (on GH), available in many other formats
-- web interface for analytic queries 
+- web interface for analytic queries
+- [Music Encoding Conference 2020 paper](https://docs.google.com/document/d/1OFGEYOKmmpbuBnAnk3X5d7isb9S4Lw2buowIFGHfWfk/edit)
 
 ## JKU Pattern Development Database
 - for "Discovery of Repeated Themes & Sections" MIREX task
