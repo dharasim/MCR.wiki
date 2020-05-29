@@ -146,11 +146,19 @@ The purpose of this wiki is to collect links to published musical corpora includ
 
 ## Josquin Research Project
 - Jesse Rodin, Craig Sapp, Clare Bokulich
-- [http://josquin.stanford.edu](http://josquin.stanford.edu), [github](https://github.com/josquin-research-project/jrp-scores)
-- ca. 750 movements from ca. 1420 - 1520
+- [https://josquin.stanford.edu](https://josquin.stanford.edu), [github](https://github.com/josquin-research-project/jrp-scores)
+- ca. 1200 movements from ca. 1420&ndash;1520
 - collected in Humdrum (on GH), available in many other formats
 - CC-BY-SA 4.0 (derivates must be published under similar license)
 - web interface for analytic queries
+
+## Tasso in Music Project
+- Emiliano Ricciardi, Craig Sapp
+- [https://www.tassomusic.org](https://www.tassomusic.org), [github](https://github.com/TassoInMusicProject/tasso-scores)
+- complete critical edition of musical settings of Torquato Tasso's poems
+- ca. 650 madrigals and 150 related works from [1572-1649](https://www.tassomusic.org/analysis/publisher-date)
+- collected in Humdrum (on GH), available in many other formats
+- web interface for analytic queries 
 
 ## JKU Pattern Development Database
 - for "Discovery of Repeated Themes & Sections" MIREX task
