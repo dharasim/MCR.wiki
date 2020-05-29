@@ -140,8 +140,12 @@ The purpose of this wiki is to collect links to published musical corpora includ
 
 ## Beethoven Piano Sonatas with Functional Harmony (BPS-FH)
 - <https://github.com/Tsung-Ping/functional-harmony>
-- chord and phrase annotations for 32 piano sonatas (Excel files)
+- chord and phrase annotations for first movements of 32 piano sonatas (Excel files)
 - Explaining paper: <http://ismir2018.ircam.fr/doc/pdfs/178_Paper.pdf>
+
+## Digital Edition of Beethoven Piano Sonatas
+- <https://github.com/craigsapp/beethoven-piano-sonatas>
+- [Humdrum encodings](https://github.com/craigsapp/beethoven-piano-sonatas/tree/master/kern) as well as [PDFs of source scans](https://github.com/craigsapp/beethoven-piano-sonatas/tree/master/reference-edition)
 
 ## Josquin Research Project
 - Jesse Rodin, Craig Sapp, Clare Bokulich
