@@ -159,7 +159,7 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - Emiliano Ricciardi, Craig Sapp
 - [https://www.tassomusic.org](https://www.tassomusic.org), [github](https://github.com/TassoInMusicProject/tasso-scores)
 - complete critical edition of musical settings of Torquato Tasso's poems
-- ca. 650 madrigals and 150 related works from [1572-1649](https://www.tassomusic.org/analysis/publisher-date)
+- ca. 750 madrigals and related genres from [1571-1649](https://www.tassomusic.org/analysis/publisher-date)
 - collected in Humdrum (on GH), available in many other formats
 - web interface for analytic queries
 - [Music Encoding Conference 2020 paper](https://docs.google.com/document/d/1OFGEYOKmmpbuBnAnk3X5d7isb9S4Lw2buowIFGHfWfk/edit)
