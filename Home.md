@@ -23,6 +23,14 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - by John Ashley Burgoyne, Jonathan Wild, and Ichiro Fujinaga
 - *An Expert Ground Truth Set for Audio Chord Recognition and Music Analysis*
 
+## SUPRA (Stanford University Piano Roll Archive)
+- <https://supra.stanford.edu>, [library exhibit](https://exhibits.stanford.edu/supra)
+- Digitized piano rolls from the Stanford Libraries, including scans, MIDI transcriptions, and audio renderings
+- Expressive piano rolls (live-recorded) of [professional piansts](https://supra.stanford.edu/performers)
+- Currently 470 rolls from Welte Mignon T100 (red) rolls from 1904&ndash;1920. [github](https://github.com/pianoroll/supra), [supra-rw dataset](https://purl.stanford.edu/xf457dx9166)
+- [ISMIR 2020 paper](http://archives.ismir.net/ismir2019/paper/000062.pdf)
+- CC BY-NC-SA 4.0 (derivates must be published under similar license)
+
 ## Performed MIDI Dataset
 - https://github.com/fosfrancesco/performed-midi-dataset
 - MIDI from recorded piano music temporally matched to the sheet music (in MuseScore format)
