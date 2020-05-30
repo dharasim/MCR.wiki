@@ -138,6 +138,11 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - sonata form structure and cadences (2000+ labels) of 32 Mozart string quartet movements
 - S/CS/CS2 patterns, cadences, pedals (1000+ labels) of 24 Bach fugues + 12 Shostakovich fugues (op.57, 1952)
 
+## Digital Edition of Mozart Piano Sonatas
+- <https://github.com/craigsapp/mozart-piano-sonatas>
+- [Humdrum encodings](https://github.com/craigsapp/mozart-piano-sonatas/tree/master/kern) as well as [PDFs of source scans](https://github.com/craigsapp/mozart-piano-sonatas/tree/master/reference-edition)
+- CC BY-NC-SA 4.0 (derivates must be published under similar license)
+
 ## Beethoven Piano Sonatas with Functional Harmony (BPS-FH)
 - <https://github.com/Tsung-Ping/functional-harmony>
 - chord and phrase annotations for first movements of 32 piano sonatas (Excel files)
