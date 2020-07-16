@@ -148,7 +148,7 @@ The purpose of this wiki is to collect links to published musical corpora includ
 
 ## The Digital Mozart Score Viewer
 - https://dme.mozarteum.at/movi/en
-- High quality scores that need to be downloaded individually
+- High quality MEI scores that need to be downloaded individually
 
 ## Digital Edition of Mozart Piano Sonatas
 - <https://github.com/craigsapp/mozart-piano-sonatas>
