@@ -146,6 +146,10 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - sonata form structure and cadences (2000+ labels) of 32 Mozart string quartet movements
 - S/CS/CS2 patterns, cadences, pedals (1000+ labels) of 24 Bach fugues + 12 Shostakovich fugues (op.57, 1952)
 
+## The Digital Mozart Score Viewer
+- https://dme.mozarteum.at/movi/en
+- High quality scores that need to be downloaded individually
+
 ## Digital Edition of Mozart Piano Sonatas
 - <https://github.com/craigsapp/mozart-piano-sonatas>
 - [Humdrum encodings](https://github.com/craigsapp/mozart-piano-sonatas/tree/master/kern) as well as [PDFs of source scans](https://github.com/craigsapp/mozart-piano-sonatas/tree/master/reference-edition)
@@ -159,6 +163,10 @@ The purpose of this wiki is to collect links to published musical corpora includ
 ## Digital Edition of Beethoven Piano Sonatas
 - <https://github.com/craigsapp/beethoven-piano-sonatas>
 - [Humdrum encodings](https://github.com/craigsapp/beethoven-piano-sonatas/tree/master/kern) as well as [PDFs of source scans](https://github.com/craigsapp/beethoven-piano-sonatas/tree/master/reference-edition)
+
+## Beethoven-Werkstatt
+- https://github.com/BeethovensWerkstatt/module2/tree/dev/data/works
+- roughly 20 MEI scores (July 20)
 
 ## Josquin Research Project
 - Jesse Rodin, Craig Sapp, Clare Bokulich
