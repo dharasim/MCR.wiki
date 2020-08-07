@@ -12,7 +12,7 @@ The purpose of this wiki is to collect links to published musical corpora includ
 
 ## iReal Jazz chord sequences
 
-- <http://musiccog.ohio-state.edu/home/index.php/iRb_Jazz_Corpus>
+- <https://www.musiccognition.osu.edu/resources/>
 - by Yuri Broze and Daniel Shanahan
 - in humdrum format
 - corpus of chord sequences of Jazz standards from Realbooks
