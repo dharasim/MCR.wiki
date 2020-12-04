@@ -31,10 +31,11 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - [ISMIR 2020 paper](http://archives.ismir.net/ismir2019/paper/000062.pdf)
 - CC BY-NC-SA 4.0 (derivates must be published under similar license)
 
-## Performed MIDI Dataset
-- https://github.com/fosfrancesco/performed-midi-dataset
-- MIDI from recorded piano music temporally matched to the sheet music (in MuseScore format)
-- 1104 performances of 205 works
+## ASAP Dataset (Aligned Scores and Performances)
+- https://github.com/fosfrancesco/asap-dataset
+- MIDI and audio performances temporally matched to sheet music (in MusicXML and MIDI)
+- Including beat, downbeat, time signature, and key signature annotations
+- 1068 MIDI performances, 520 audio performances (from MAESTRO), aligned to 222 pieces
 
 ## MAESTRO (by Magenta)
 - https://magenta.tensorflow.org/datasets/maestro
