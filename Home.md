@@ -18,6 +18,12 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - corpus of chord sequences of Jazz standards from Realbooks
 - community-based data set
 
+## Charlie Parker Omnibook
+- <https://nubo.ircam.fr/index.php/s/BPtsmcqPQCNedgc>
+- 50 solos with chord labels
+- available in MIDI, musicXML and MuseScore
+
+
 ## McGill Billboard Project
 - <http://ddmal.music.mcgill.ca/research/billboard>
 - by John Ashley Burgoyne, Jonathan Wild, and Ichiro Fujinaga
