@@ -269,3 +269,7 @@ The Million Song Dataset is a freely-available collection of audio features and 
 ## Johann Crueger Cantional Settings
 * Lilypond files
 * https://miami.uni-muenster.de/Record/c8e13273-c323-4c20-93f3-e3e6caff3224 (ZIP file)
+
+## The Sessions 
+* ABC encodings of (versions of) Irish folk tunes
+* https://thesession.org/
