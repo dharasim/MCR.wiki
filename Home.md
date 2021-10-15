@@ -273,3 +273,4 @@ The Million Song Dataset is a freely-available collection of audio features and 
 ## The Sessions 
 * ABC encodings of (versions of) Irish folk tunes
 * https://thesession.org/
+* GitHub: https://github.com/adactio/thesession-data (CSV files, updated weekly)
