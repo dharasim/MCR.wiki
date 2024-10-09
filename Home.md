@@ -274,3 +274,8 @@ The Million Song Dataset is a freely-available collection of audio features and 
 * ABC encodings of (versions of) Irish folk tunes
 * https://thesession.org/
 * GitHub: https://github.com/adactio/thesession-data (CSV files, updated weekly)
+
+## Symbolically Encoded Il Lauro Secco dataset (SEILS) dataset
+* 16th century anthology of Italian madrigals "Il Lauro Secco", published for the first time in 1582 by Vittorio Baldini in Ferrara
+* scores in lilypond, music XML, MIDI, Finale, **kern, **mens, MEI, agnostic, semantic, and pdf formats, in white mensural and modern notation
+* https://github.com/SEILSdataset/SEILSdataset
