@@ -279,3 +279,13 @@ The Million Song Dataset is a freely-available collection of audio features and 
 * 16th century anthology of Italian madrigals "Il Lauro Secco", published for the first time in 1582 by Vittorio Baldini in Ferrara
 * scores in lilypond, music XML, MIDI, Finale, **kern, **mens, MEI, agnostic, semantic, and pdf formats, in white mensural and modern notation
 * https://github.com/SEILSdataset/SEILSdataset
+
+## ORCH.A.R.D
+
+* The Orchestration Analysis and Research Database (Orchard) contains over 4439 annotations of orchestral grouping effects within 66 full movements of orchestral pieces, spanning 1787-1943 (and one piece from 2004), and continues to grow! 
+* https://orchard.actor-project.org/
+
+## choco
+
+* ChoCo provides 20K+ timed chord annotations of scores and tracks, that were integrated, standardised, and semantically enriched from a number of repositories and databases, for a variety of genres and styles
+* https://github.com/smashub/choco
