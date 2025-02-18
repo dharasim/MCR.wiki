@@ -295,3 +295,20 @@ The Million Song Dataset is a freely-available collection of audio features and 
 * contains 64 audio excerpts focused on symphonic music. with their corresponding annotation of the melody.
 * https://www.upf.edu/web/mtg/orchset
 
+## MedleyDB: A Dataset of Multitrack Audio for Music Research
+
+* 74 multitracks
+* https://medleydb.weebly.com/
+
+## MASS: Music Audio Signal Separation
+
+* MatLab format
+* several song snips of a few seconds (10s-40s) with lyrics and description of effects
+* https://www.upf.edu/web/mtg/mass
+
+## A Convolutional Approach to Melody Line Identification in Symbolic Scores
+
+*  "Mozart" consists of $38$ movements from (13) Mozart Piano Sonatas, for which the main melody line was annotated manually by a professional pianist
+* "Pop" consists of $83$ popular songs (including pop and jazz)
+* "Web, used only for testing, comprises MIDI files crawled from the web This dataset includes $169$ Western art music compositions from the late 16th to the early 20th centuries
+* https://limunimi.github.io/Symbolic-Melody-Identification/data/
