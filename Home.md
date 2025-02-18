@@ -289,3 +289,9 @@ The Million Song Dataset is a freely-available collection of audio features and 
 
 * ChoCo provides 20K+ timed chord annotations of scores and tracks, that were integrated, standardised, and semantically enriched from a number of repositories and databases, for a variety of genres and styles
 * https://github.com/smashub/choco
+
+## ORCHSET: a dataset for melody extraction in symphonic music recordings
+
+* contains 64 audio excerpts focused on symphonic music. with their corresponding annotation of the melody.
+* https://www.upf.edu/web/mtg/orchset
+
