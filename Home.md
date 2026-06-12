@@ -202,6 +202,12 @@ The purpose of this wiki is to collect links to published musical corpora includ
 - requires "academic subscription"
 - [website info](http://kunstderfuge.com/info.htm)
 
+## The Music Listening Histories Dataset (MLHD)
+
+https://ddmal.ca/research/The_Music_Listening_Histories_Dataset_(MLHD)/
+
+The Music Listening Histories Dataset (MLHD) is a large-scale collection of music listening events assembled from more than 27 billion time-stamped logs extracted from Last.fm.
+
 ## Million Song Dataset
 The Million Song Dataset is a freely-available collection of audio features and metadata for a million contemporary popular music tracks.
 - The core of the dataset is the feature analysis and metadata for one million songs, provided by The Echo Nest. The dataset does not include any audio, only the derived features. Note, however, that sample audio can be fetched from services like 7digital, using code we provide.
